@@ -1,0 +1,361 @@
+.menu-card {
+  width: 100%;
+  height: 311px;
+  position: relative;
+  overflow: hidden;
+  margin-top: -5px;
+}
+
+.menu-card .card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Gradient overlay */
+.menu-overlay {
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.71),
+    rgba(0, 0, 0, 0.50)
+  );
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* MENU Title */
+.menu-overlay .card-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+}
+
+/* Card text */
+.menu-overlay .card-text {
+  max-width: 681px;
+  color: #BBBBBB;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 auto;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 991px) {
+  .menu-card {
+    height: auto;
+  }
+
+  .menu-card .card-img {
+    height: auto;
+  }
+
+  .menu-overlay {
+    padding: 40px 20px;
+  }
+
+  .menu-overlay .card-title {
+    font-size: 36px;
+  }
+
+  .menu-overlay .card-text {
+    font-size: 14px;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 576px) {
+  .menu-overlay .card-title {
+    font-size: 28px;
+  }
+
+  .menu-overlay .card-text {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+
+/* Container with background */
+.menu-container {
+  width: 100%;
+  height: 79px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  gap: 12px;
+}
+
+/* Button */
+.menu-btn {
+  width: 114px;
+  height: 50px;
+  border: 0.5px solid #C5A059;
+  background-color: transparent;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu-btn:hover {
+  background-color: #C5A059;
+  color: #fff;
+}
+
+.menu-btn2 {
+  width: 114px;
+  height: 50px;
+  border: 0.5px solid #C5A059;
+  background-color: #C5A059;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Middle container */
+/* Container for middle section */
+.menu-container1 {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 1304px;
+  box-sizing: border-box;
+}
+
+/* Left image */
+.menu-container1 .menu-img:first-child {
+  width: 250px;
+  height: 1300px;
+  
+  
+}
+
+/* Center red bordered box */
+.menu-textarea {
+  position: relative;
+  border: 3px solid red;
+  padding: 40px 30px;
+  height: 1200px;
+  width: 1440px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+color: #fff;
+  box-sizing: border-box;
+}
+
+/* Heading in the center box */
+.menu-textarea h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #d80000; /* optional red heading */
+}
+
+/* Container for menu items columns */
+.menu-items-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+/* Right side div */
+.rightsidediv, .leftsidediv {
+  flex: 1;
+}
+
+/* Menu item headings */
+.mainhead1 {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px 0 5px 0;
+}
+
+/* Menu item descriptions */
+.mainhead2 {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+/* Images inside the box */
+.menu-textarea .menu-img.appitizer {
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  width: 100px;
+  height: auto;
+}
+
+.menu-textarea .menu-img.salad {
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 100px;
+  height: auto;
+}
+
+.menu-textarea .menu-img.raoo {
+  position: absolute;
+ top: -30px;
+  right: -30px;
+  width: 100px;
+  height: auto;
+}
+
+/* Right side image outside the box */
+.menu-bg {
+ 
+  width: 250px;
+  height: 1300px;
+  
+ 
+}
+/* Container for each menu section */
+.menu-textarea h2,
+.menu-textarea h3 {
+    font-family: 'Arial', sans-serif;
+    color: white;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Menu item container */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 0;
+
+}
+
+/* Item name and description on the left */
+.menu-item h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    color: white;
+}
+
+/* Optional description below name */
+.menu-item p {
+    font-size: 14px;
+    margin: 2px 0 0 0;
+    color: #ccc; 
+}
+
+/* Price on the right side */
+.menu-item .price {
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+}
+
+/* Appetizers and salads section separation */
+.menu-textarea h3 + .menu-item {
+    margin-top: 10px;
+}
+
+/* Salad section boxed like image */
+.menu-textarea .salad-section {
+    border: 1px solid #fff;
+    padding: 10px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Salad name and price */
+.menu-textarea .salad-section .menu-item {
+    border-bottom: none;
+    padding: 5px 0;
+}
+/* --- Add these styles to your Menu.css --- */
+
+/* Main title for a menu section (e.g., "APPETIZERS") */
+.menu-section-title {
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 2.5rem;
+  margin-top: 1rem;
+}
+
+/* Grid container for two-column layout */
+.items-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  grid-column-gap: 5rem; /* Space between columns */
+  grid-row-gap: 1rem; /* Space between rows */
+}
+
+/* Container for a single menu item (heading + description) */
+.menu-item {
+  padding-bottom: 1.5rem; /* Space below each item's description */
+}
+
+/* This is the key container for the "Name.....Price" line */
+.item-top-line {
+  display: flex; /* This enables the flexible layout */
+  align-items: baseline; /* Aligns the text vertically */
+  width: 100%;
+}
+
+.menu-item {
+  margin-bottom: 1rem;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+}
+
+.item-name {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.item-dots {
+  flex-grow: 1;
+  border-bottom: 1px dotted #777;
+  margin: 0 0.5rem;
+  transform: translateY(-1px);
+}
+
+.item-price {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.item-description {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
